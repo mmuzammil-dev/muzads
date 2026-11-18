@@ -2,13 +2,6 @@ package com.muzdev.muzads.utill
 
 object Companions {
 
-    const val PRODUCT_WEEKLY = "weekly_id"
-    const val PRODUCT_YEARLY = "yearly_id"
-    const val PRODUCT_MONTHLY = "monthly_id"
-    const val EMAIL_SUBJECT = "Universal Remote - App Feedback"
-    const val SUPPORT_EMAIL = "info@dzinemedia.com"
-    const val IS_RATE_US_DONE = "isRateUsDone"
-    const val JUST_RATED = "JUST_RATED"
 
     const val IS_BILLING_PURCHASED = "isBillingPurchased"
     const val SHOW_SUBSCRIPTION = "showSubscription"
