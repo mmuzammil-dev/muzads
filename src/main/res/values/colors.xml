@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_color">#02ADF7</color>
+    <color name="grey_color">#E0E0E0</color>
+
+
+    <color name="navbar_items">#A4A7AE</color>
+
+    <color name="white_20">#33FFFFFF</color>
+    <color name="ad_dialog_scrim">#000000</color>
+    <color name="ad_card_bg">#FFFFFF</color>
+    <color name="ad_card_stroke">#E6E8F7</color>
+    <color name="ad_accent">#6366F1</color>
+    <color name="ad_heading">#0B0B0B</color>
+    <color name="ad_body">#6B6E8A</color>
+    <color name="ad_badge_text">#FFFFFF</color>
+    <color name="ad_cta_text">#FFFFFF</color>
+    <color name="ad_shimmer_base">#E8EAF6</color>
+</resources>
